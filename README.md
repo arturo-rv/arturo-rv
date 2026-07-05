@@ -22,18 +22,6 @@
 
 ---
 
-## 💻 Tech stack
-
-| Category | Technologies |
-|----------|--------------|
-| **Languages** | JavaScript, TypeScript, Python, Go, Java |
-| **Frameworks** | Express, Django, Spring Boot, FastAPI |
-| **Databases** | PostgreSQL, MySQL, MongoDB, Redis |
-| **Cloud & DevOps** | AWS, Docker, Kubernetes, GitHub Actions |
-| **Tools** | Git, Linux, Nginx, PM2 |
-
----
-
 ### GitHub Stats 
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=arturo-rv&theme=onedark)](https://git.io/streak-stats)
