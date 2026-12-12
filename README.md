@@ -24,9 +24,8 @@
 
 ### GitHub Stats 
 
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=arturo-rv)
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=arturo-rv&theme=onedark)](https://git.io/streak-stats)
-
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=arturo-rv)](https://github.com/stats-organization/github-stats-extended)
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=arturo-rv&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=arturo-rv&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark_github)
