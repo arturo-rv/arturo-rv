@@ -5,7 +5,7 @@
 
   <!-- SUBTÍTULO DINÁMICO EN ROJO -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=EF4444&center=true&vCenter=true&width=640&lines=Software+Engineer+%26+Backend+Developer;Systems+Engineering+%40+UCB+Bolivia;Founder+of+ZEINO+%E2%80%94+Technology+%26+Innovation" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=EF4444&center=true&vCenter=true&width=640&lines=Full+Stack+%26+Backend+Software+Engineer;Systems+Engineering+%40+UCB+Bolivia;Founder+of+ZEINO+%E2%80%94+Technology+%26+Innovation" alt="Typing SVG" />
   </a>
 </div>
 
@@ -14,9 +14,9 @@
 <!-- SOBRE MÍ -->
 ### 🎆 About Me
 
-🔹 **Software Engineer** passionate about backend development and scalable systems.  
+🔹 **Software Engineer** passionate about backend development, frontend architecture, and scalable systems.  
 🔹 Exploring new technologies, building clean architectures, and contributing to open-source.  
-🔹 Focused on optimizing processes and writing code that others enjoy reading.  
+🔹 Focused on optimizing processes, documenting APIs, and writing code that others enjoy reading.  
 🎓 **Systems Engineering** @ UCB Bolivia | Founder of **ZEINO**.
 
 ---
@@ -32,17 +32,31 @@
     <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
   </p>
 
-  **Currently Learning & Backend Ecosystem**
+  **Backend & Databases**
   <p>
     <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-    <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-    <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=swagger&logoColor=white" alt="REST APIs" />
+    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+    <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
     <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
+    <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
     <img src="https://img.shields.io/badge/Database_Design-1E293B?style=for-the-badge&logo=databricks&logoColor=white" alt="Database Design" />
   </p>
 
-  **Development Tools**
+  **Frontend Ecosystem**
   <p>
+    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  </p>
+
+  **DevOps, API Testing & Tools**
+  <p>
+    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+    <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+    <img src="https://img.shields.io/badge/Bruno-F4AA41?style=for-the-badge&logo=bruno&logoColor=black" alt="Bruno" />
+    <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver" />
+    <img src="https://img.shields.io/badge/Swagger_%2F_OpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger OpenAPI" />
     <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </p>
@@ -76,3 +90,5 @@
     </a>
   </p>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E293B&height=90&section=footer" width="100%" />
