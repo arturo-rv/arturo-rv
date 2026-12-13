@@ -50,15 +50,15 @@
 
 ---
 
-<!-- ESTADÍSTICAS DE GITHUB -->
+<!-- ESTADÍSTICAS DE GITHUB (COMPACTAS) -->
 <div align="center">
   <h3>📊 GitHub Metrics</h3>
   <p>
-    <img height="165em" src="https://github-readme-stats.vercel.app/api?username=arturo-rv&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Arturo's GitHub Stats" />
-    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arturo-rv&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
+    <img height="135em" src="https://github-readme-stats.vercel.app/api?username=arturo-rv&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Arturo's GitHub Stats" />
+    <img height="135em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arturo-rv&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
   </p>
   <p>
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=arturo-rv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+    <img height="135em" src="https://github-readme-streak-stats.herokuapp.com/?user=arturo-rv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   </p>
 </div>
 
