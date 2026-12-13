@@ -3,9 +3,9 @@
   <h1>👋 Hi! I'm Arturo Reyes Vallejos</h1>
   <p><em>"My personal account"</em></p>
 
-  <!-- SUBTÍTULO DINÁMICO -->
+  <!-- SUBTÍTULO DINÁMICO EN ROJO -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Software+Engineer+%26+Backend+Developer;Systems+Engineering+%40+UCB+Bolivia;Founder+of+ZEINO+%E2%80%94+Technology+%26+Innovation" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=EF4444&center=true&vCenter=true&width=640&lines=Software+Engineer+%26+Backend+Developer;Systems+Engineering+%40+UCB+Bolivia;Founder+of+ZEINO+%E2%80%94+Technology+%26+Innovation" alt="Typing SVG" />
   </a>
 </div>
 
