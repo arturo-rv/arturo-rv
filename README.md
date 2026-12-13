@@ -11,7 +11,7 @@
 
 <br/>
 
-<!-- SOBRE MÍ (Versión concisa) -->
+<!-- SOBRE MÍ -->
 ### 🎆 About Me
 
 🔹 **Software Engineer** passionate about backend development and scalable systems.  
@@ -21,18 +21,28 @@
 
 ---
 
-<!-- TECH STACK CON BADGES -->
+<!-- TECH STACK CON BADGES SEPARADOS -->
 <div align="center">
-  <h3>💻 Tech Stack</h3>
+  <h3>💻 Technologies & Tools</h3>
 
+  **Programming Languages**
   <p>
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
     <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
     <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  </p>
+
+  **Currently Learning & Backend Ecosystem**
+  <p>
     <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
     <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
     <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=swagger&logoColor=white" alt="REST APIs" />
     <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
+    <img src="https://img.shields.io/badge/Database_Design-1E293B?style=for-the-badge&logo=databricks&logoColor=white" alt="Database Design" />
+  </p>
+
+  **Development Tools**
+  <p>
     <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </p>
