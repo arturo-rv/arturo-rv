@@ -76,5 +76,3 @@
     </a>
   </p>
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E293B&height=90&section=footer" width="100%" />
