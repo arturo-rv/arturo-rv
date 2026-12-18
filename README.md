@@ -73,3 +73,18 @@
     <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver" />
     <img src="https://img.shields.io/badge/Swagger_%2F_OpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger OpenAPI" />
     <img src="
+
+<!-- CONTACTO Y FOOTER -->
+<div align="center">
+  <h3>📫 Connect With Me</h3>
+  <p>
+    <a href="https://github.com/arturo-rv" target="_blank">
+      <img src="https://img.shields.io/badge/GitHub-@arturo--rv-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=arturoreyesv31@gmail.com" target="_blank">
+      <img src="https://img.shields.io/badge/Gmail-arturoreyesv31%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    </a>
+  </p>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E293B&height=90&section=footer" width="100%" />
