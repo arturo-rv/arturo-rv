@@ -56,53 +56,5 @@
 
   **AI Layer & Agentic Workflow**
   <p>
-    <img src="https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge&logo=openai&logoColor=white" alt="OpenRouter" />
     <img src="https://img.shields.io/badge/fal.ai-111111?style=for-the-badge&logo=lightning&logoColor=white" alt="fal.ai" />
-    <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
-    <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
-    <img src="https://img.shields.io/badge/Claude_Design-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Design" />
-  </p>
-
-  **DevOps, API Testing & Tools**
-  <p>
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-    <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-    <img src="https://img.shields.io/badge/Coolify-6B21A8?style=for-the-badge&logo=coolify&logoColor=white" alt="Coolify" />
-    <img src="https://img.shields.io/badge/Bruno-F4AA41?style=for-the-badge&logo=bruno&logoColor=black" alt="Bruno" />
-    <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver" />
-    <img src="https://img.shields.io/badge/Swagger_%2F_OpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger OpenAPI" />
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </p>
-</div>
-
----
-
-<!-- ESTADÍSTICAS DE GITHUB (COMPACTAS) -->
-<div align="center">
-  <h3>📊 GitHub Metrics</h3>
-  <p>
-    <img height="135em" src="https://github-readme-stats.vercel.app/api?username=arturo-rv&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Arturo's GitHub Stats" />
-    <img height="135em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arturo-rv&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
-  </p>
-  <p>
-    <img height="135em" src="https://github-readme-streak-stats.herokuapp.com/?user=arturo-rv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  </p>
-</div>
-
----
-
-<!-- CONTACTO Y FOOTER -->
-<div align="center">
-  <h3>📫 Connect With Me</h3>
-  <p>
-    <a href="https://github.com/arturo-rv" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-@arturo--rv-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=arturoreyesv31@gmail.com" target="_blank">
-      <img src="https://img.shields.io/badge/Gmail-arturoreyesv31%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-    </a>
-  </p>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E293B&height=90&section=footer" width="100%" />
+    <img src="
