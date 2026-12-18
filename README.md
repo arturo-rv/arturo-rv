@@ -5,7 +5,7 @@
 
   <!-- SUBTÍTULO DINÁMICO EN ROJO -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=EF4444&center=true&vCenter=true&width=640&lines=Full+Stack+%26+Backend+Software+Engineer;Systems+Engineering+%40+UCB+Bolivia;Founder+of+ZEINO+%E2%80%94+Technology+%26+Innovation" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=EF4444&center=true&vCenter=true&width=640&lines=Full+Stack+Software+Engineer;Systems+Engineering;Founder+of+ZEINO+%E2%80%94+Technology+%26+Innovation" alt="Typing SVG" />
   </a>
 </div>
 
@@ -38,7 +38,6 @@
     <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
     <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
     <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-    <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic" />
     <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
     <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
     <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
@@ -72,7 +71,26 @@
     <img src="https://img.shields.io/badge/Bruno-F4AA41?style=for-the-badge&logo=bruno&logoColor=black" alt="Bruno" />
     <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver" />
     <img src="https://img.shields.io/badge/Swagger_%2F_OpenAPI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger OpenAPI" />
-    <img src="
+    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </p>
+</div>
+
+---
+
+<!-- ESTADÍSTICAS DE GITHUB (COMPACTAS) -->
+<div align="center">
+  <h3>📊 GitHub Metrics</h3>
+  <p>
+    <img height="135em" src="https://github-readme-stats.vercel.app/api?username=arturo-rv&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Arturo's GitHub Stats" />
+    <img height="135em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arturo-rv&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  </p>
+  <p>
+    <img height="135em" src="https://github-readme-streak-stats.herokuapp.com/?user=arturo-rv&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  </p>
+</div>
+
+---
 
 <!-- CONTACTO Y FOOTER -->
 <div align="center">
